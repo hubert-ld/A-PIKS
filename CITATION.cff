@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "A-PIKS: Active Learning for Physics-Informed Kernel Methods (code)"
+type: software
+license: MIT
+repository-code: "https://github.com/hubert-ld/A-PIKS"
+url: "https://arxiv.org/abs/2612.15598"
+authors:
+  - family-names: Leroux
+    given-names: Hubert
+  - family-names: Brogat-Motte
+    given-names: Luc
+  - family-names: Bona-Pellissier
+    given-names: Joachim
+  - family-names: Rosasco
+    given-names: Lorenzo
+preferred-citation:
+  type: article
+  title: "A-PIKS: Active Learning for Physics-Informed Kernel Methods"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.15598"
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2612.15598"
+    - type: other
+      value: "arXiv:2612.15598"
+  authors:
+    - family-names: Leroux
+      given-names: Hubert
+    - family-names: Brogat-Motte
+      given-names: Luc
+    - family-names: Bona-Pellissier
+      given-names: Joachim
+    - family-names: Rosasco
+      given-names: Lorenzo

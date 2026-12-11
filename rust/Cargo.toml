@@ -1,0 +1,32 @@
+[package]
+name = "piks"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of the two-phase greedy PIKS machinery used by pikspy's gridsearch_convergence.py"
+
+[lib]
+name = "piks"
+path = "src/lib.rs"
+
+# Both CLI drivers (gridsearch, gridsearch_grid_free) live under src/bin/ and
+# are auto-discovered by Cargo -- no [[bin]] table needed. See
+# src/bin/gridsearch.rs and src/bin/gridsearch_grid_free.rs.
+
+[dependencies]
+# Pure-Rust linear algebra (no system BLAS/LAPACK dependency required to build --
+# `cargo build --release` always works standalone). See rust/README.md for how
+# to opt into a BLAS backend (ndarray's "blas" feature) for extra speed once
+# OpenBLAS/Accelerate is available on the target machine.
+ndarray = "0.16"
+# Thread-based data parallelism for --n-jobs / --fork-jobs. Unlike the Python
+# version's ProcessPoolExecutor (needed there only to route around the GIL and
+# unpicklable kernel closures), this is genuine shared-memory parallelism: no
+# process spawn, no serialization, no "rebuild cfg in every worker" workaround.
+rayon = "1"
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

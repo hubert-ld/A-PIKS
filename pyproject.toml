@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pikspy"
+version = "0.1.0"
+description = "A-PIKS: two-phase greedy active learning for physics-informed kernel ridge regression."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+  { name = "Hubert Leroux" },
+  { name = "Luc Brogat-Motte" },
+  { name = "Joachim Bona-Pellissier" },
+  { name = "Lorenzo Rosasco" },
+]
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "matplotlib",
+  "pandas",
+  "tqdm",
+  "sympy",
+  "threadpoolctl",
+  "ipython",
+]
+
+[project.urls]
+Homepage = "https://github.com/hubert-ld/A-PIKS"
+Paper = "https://arxiv.org/abs/2612.15598"
+
+[project.optional-dependencies]
+notebooks = ["jupyter", "imageio", "imageio-ffmpeg", "scipy"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

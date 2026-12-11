@@ -1,0 +1,17 @@
+\begin{tabular}{lccccc}
+\toprule
+Design & $(64,16)$ & $(100,25)$ & $(256,16)$ & $(256,64)$ & $(400,100)$ \\
+\midrule
+A-PIKS & \textbf{0.1071} & \textbf{0.0524} & \textbf{0.0331} & \textbf{0.0124} & \textbf{0.0087} \\
+regular grids & 0.1706 & 0.0888 & 0.1450 & 0.0201 & 0.0098 \\
+scrambled Sobol & 0.1492 & 0.0857 & 0.0445 & 0.0199 & 0.0118 \\
+uniform random & 0.2369 & 0.1317 & 0.0846 & 0.0377 & 0.0222 \\
+greedy physics + random values & 0.1598 & 0.0913 & 0.0530 & 0.0224 & 0.0145 \\
+random physics + greedy values & 0.1382 & 0.0689 & 0.0573 & 0.0161 & 0.0098 \\
+joint greedy (unweighted) & 0.8703 & 0.8672 & 0.4675 & 0.4674 & 0.1447 \\
+joint greedy (normalised) & 0.2082 & 0.1805 & 0.1274 & 0.1267 & 0.0902 \\
+\midrule
+KRR, $n$ values ($m=0$) & 0.3110 & 0.1898 & 0.3110 & 0.0483 & 0.0235 \\
+KRR, $n+m$ values & 0.0313 & 0.0178 & 0.0090 & 0.0083 & 0.0065 \\
+\bottomrule
+\end{tabular}

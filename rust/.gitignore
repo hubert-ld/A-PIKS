@@ -1,0 +1,4 @@
+/target
+/outputs
+/.zig-cache
+.DS_Store
